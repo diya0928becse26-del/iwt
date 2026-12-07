@@ -1,0 +1,5 @@
+Practical 15: Responsive News Portal using Media Queries
+
+Aim: Create a responsive webpage for mobile phones, tablets and desktops using viewport units, relative units, breakpoints and media queries.
+Concept: Relative units such as %, rem and vw help layouts adapt to screen size. Media queries apply CSS rules at selected viewport widths, allowing columns and text to adjust for different devices.
+Expected output: A news layout that changes from multiple columns on a wide screen to one column on a phone.

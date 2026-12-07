@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pseudo-classes and Pseudo-elements</title>
+  <style>
+    body{font-family:Arial;background:#f2f5f8;padding:35px}
+    .card{max-width:600px;margin:auto;background:white;padding:25px;border-radius:10px;border-left:5px solid #315b85}
+    .card h1::before{content:"★ ";color:#d69b20}
+    .card p::after{content:"  ✓";color:#218653;font-weight:bold}
+    a{display:inline-block;margin-top:12px;padding:10px 16px;background:#19365b;color:white;text-decoration:none;border-radius:5px}
+    a:hover{background:#315b85}
+    a:focus{outline:3px solid #d69b20;outline-offset:3px}
+    li:first-child{font-weight:bold;color:#315b85}
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>Important Notice</h1>
+    <p>Web Technology practical submissions are now open.</p>
+    <ul><li>Check your practical files.</li><li>Keep code and documentation organized.</li></ul>
+    <a href="https://developer.mozilla.org/">Explore CSS documentation</a>
+  </main>
+</body>
+</html>

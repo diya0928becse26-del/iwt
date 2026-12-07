@@ -1,0 +1,5 @@
+Practical 4: Course Information Webpage
+
+Aim: Develop a course information webpage using ordered/unordered lists, nested lists, tables, hyperlinks and navigation links.
+Concept: Lists organize related items, tables display structured data in rows and columns, and hyperlinks connect pages or page sections.
+Expected output: A course page showing subjects, topics and a weekly timetable.

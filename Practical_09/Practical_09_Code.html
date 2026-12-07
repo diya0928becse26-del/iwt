@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portal</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Arial;background:#f3f6fa;color:#243247}
+    header{background:#19365b;color:white;padding:18px 6%}nav{background:#e4ebf3;padding:14px 6%}
+    nav a{margin-right:20px;color:#19365b;text-decoration:none;font-weight:bold}
+    main{max-width:1000px;margin:25px auto;padding:0 18px;display:grid;grid-template-columns:2fr 1fr;gap:20px}
+    .card{background:white;padding:20px;border-radius:10px;box-shadow:0 2px 8px #ccd3dc}
+    input,textarea{width:100%;padding:10px;margin:7px 0 14px;border:1px solid #aaa;border-radius:5px}
+    button{background:#19365b;color:white;padding:10px 16px;border:0;border-radius:5px;cursor:pointer}
+    #message{color:green}@media(max-width:650px){main{grid-template-columns:1fr}nav a{display:inline-block;margin:5px}}
+  </style>
+</head>
+<body>
+  <header><h1>Student Portal</h1><p>Welcome to your learning dashboard</p></header>
+  <nav><a href="#dashboard">Dashboard</a><a href="#notices">Notices</a><a href="#feedback">Feedback</a></nav>
+  <main>
+    <section class="card" id="dashboard"><h2>Dashboard</h2><p>View your academic updates and important information here.</p><button onclick="alert('Your profile is ready to view.')">View Profile</button></section>
+    <section class="card" id="notices"><h2>Notices</h2><ul><li>Check your class timetable.</li><li>Submit assignments before the deadline.</li></ul></section>
+    <section class="card" id="feedback"><h2>Feedback</h2><form onsubmit="event.preventDefault();document.getElementById('message').textContent='Thank you for your feedback!';this.reset();"><label for="feedbackText">Your message</label><textarea id="feedbackText" required></textarea><button type="submit">Send Feedback</button></form><p id="message" role="status"></p></section>
+  </main>
+</body>
+</html>

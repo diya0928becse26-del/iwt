@@ -1,0 +1,5 @@
+Practical 12: CSS Selectors, Specificity and Inheritance
+
+Aim: Create a student profile page demonstrating element, class, ID, attribute and combined selectors, specificity and inheritance.
+Concept: Element selectors target tags, class selectors target class values, ID selectors target a unique ID, and attribute selectors target elements by attributes. Combined selectors target elements based on relationships. More specific rules generally override less specific rules; some properties inherit from parents.
+Expected output: A profile card with differently styled headings, text and links.

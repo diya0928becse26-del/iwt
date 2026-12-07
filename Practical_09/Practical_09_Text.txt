@@ -1,0 +1,5 @@
+Practical 9: College Student Portal UI/UX
+
+Aim: Create a college/student portal with navigation, structured sections, buttons, forms and feedback messages using basic UI/UX principles.
+Concept: Consistent navigation, clear labels, readable spacing and visible feedback make an interface easier to understand and use. This is a front-end demonstration; the form does not store data on a server.
+Expected output: A student dashboard with navigation links, a notice area and a feedback form.

@@ -1,0 +1,5 @@
+Practical 13: Product Card and CSS Box Model
+
+Aim: Design a product/service card using margins, padding, borders, backgrounds, width, height and box-sizing.
+Concept: The CSS box model consists of content, padding, border and margin. With box-sizing:border-box, declared width and height include padding and border.
+Expected output: A centered product card with an image, description and button.

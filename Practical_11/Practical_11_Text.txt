@@ -1,0 +1,5 @@
+Practical 11: Inline, Internal and External CSS
+
+Aim: Style a webpage using inline, internal and external CSS, demonstrating selectors, colors, units, typography and text styling.
+Concept: Inline CSS is written in an element's style attribute, internal CSS is written inside a style element, and external CSS is stored in a separate .css file. This practical uses all three methods.
+Files: Practical_11.html links to Practical_11.css. Keep both files in the same folder.

@@ -1,0 +1,5 @@
+Practical 14: Responsive Food Menu using Flexbox
+
+Aim: Develop a responsive food menu/product catalogue using CSS Flexbox for alignment, spacing, direction, wrapping and sizing.
+Concept: Flexbox arranges items along a main axis. display:flex activates it, justify-content aligns items on the main axis, align-items aligns them on the cross axis, and flex-wrap allows items to move onto another line.
+Expected output: Responsive food cards that wrap on smaller screens.

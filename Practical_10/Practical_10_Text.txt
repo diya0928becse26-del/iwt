@@ -1,0 +1,5 @@
+Practical 10: Accessible College Student Webpage
+
+Aim: Improve a college/student webpage with semantic HTML, meaningful labels, image alternative text, accessible form controls and keyboard-friendly navigation.
+Concept: Semantic landmarks, descriptive alt text, associated labels, visible focus indicators and logical heading order help people using assistive technologies and keyboard navigation.
+Expected output: An accessible student page with skip link, labeled form and keyboard-visible focus styles.

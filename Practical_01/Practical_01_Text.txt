@@ -1,0 +1,6 @@
+Practical 1: Client–Server Architecture and HTTP Requests/Responses
+
+Aim: Explain client–server architecture and observe HTTP requests and responses using Browser Developer Tools.
+Concept: A client (browser) sends an HTTP request to a server. The server processes it and returns an HTTP response containing a status code, headers and usually a body. Open the page, press F12, select Network, reload, and inspect the request method, URL, status code, headers and response.
+Files: Practical_01.html is a small page to load while observing the Network panel.
+Expected observation: A successful page request commonly returns status 200 (OK).

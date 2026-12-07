@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validated Registration Form</title>
+  <style>body{font-family:Arial;max-width:520px;margin:30px auto;padding:15px}label{display:block;margin:13px 0}input{display:block;width:100%;padding:9px;box-sizing:border-box}</style>
+</head>
+<body>
+  <h1>Student Registration</h1>
+  <form>
+    <label>Full Name
+      <input type="text" required minlength="3" maxlength="30" pattern="[A-Za-z ]+" title="Use letters and spaces only">
+    </label>
+    <label>Email
+      <input type="email" required>
+    </label>
+    <label>Phone Number
+      <input type="tel" required pattern="[0-9]{10}" title="Enter exactly 10 digits">
+    </label>
+    <label>Age
+      <input type="number" min="16" max="30" required>
+    </label>
+    <label>Password
+      <input type="password" minlength="8" maxlength="20" required>
+    </label>
+    <button type="submit">Submit</button>
+    <button type="reset">Reset</button>
+  </form>
+</body>
+</html>

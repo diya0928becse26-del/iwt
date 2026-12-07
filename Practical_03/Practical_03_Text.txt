@@ -1,0 +1,5 @@
+Practical 3: Department Webpage with Semantic HTML
+
+Aim: Build a department webpage using header, nav, section, article, aside and footer.
+Concept: Semantic HTML elements describe the purpose of content. They improve document structure, accessibility and search-engine understanding.
+Expected output: A department page with navigation, main information, a news article, sidebar and footer.

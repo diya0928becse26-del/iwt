@@ -1,0 +1,5 @@
+Practical 8: College Course Webpage with Meta Tags and SEO
+
+Aim: Prepare an online college course webpage using meta tags, favicon, page title, semantic elements, headings and basic SEO practices.
+Concept: Meta description summarizes the page, viewport supports responsive layouts, title identifies the page in browser tabs, and semantic headings organize content. A favicon identifies the site in the browser tab.
+Expected output: A structured course landing page with basic metadata and search-friendly content.

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive News Portal</title>
+  <style>
+    *{box-sizing:border-box}body{margin:0;font-family:Arial;background:#f2f4f7}
+    header{background:#19365b;color:white;padding:2vw 5vw}
+    .layout{display:grid;grid-template-columns:2fr 1fr;gap:2rem;padding:2rem 5vw}
+    article,aside{background:white;padding:1.2rem;border-radius:8px}
+    h1{font-size:clamp(1.5rem,3vw,2.5rem)}
+    img{max-width:100%;height:auto}
+    @media(max-width:800px){.layout{grid-template-columns:1fr;padding:1.5rem 4vw}}
+    @media(max-width:480px){header{text-align:center;padding:5vw 3vw}.layout{padding:1rem 3vw}article,aside{padding:1rem}}
+  </style>
+</head>
+<body>
+  <header><h1>Campus News Daily</h1><p>Updates, stories and announcements</p></header>
+  <main class="layout">
+    <article><h2>Technology Club Hosts Innovation Week</h2><img src="https://placehold.co/800x300?text=Campus+Innovation" alt="Students at a campus innovation event"><p>The college technology club is organizing workshops, demonstrations and student project displays this week.</p></article>
+    <aside><h2>Latest Updates</h2><ul><li>Library hours extended</li><li>Sports registrations open</li><li>Project submissions due Friday</li></ul></aside>
+  </main>
+</body>
+</html>

@@ -1,0 +1,5 @@
+Practical 16: CSS Pseudo-classes and Pseudo-elements
+
+Aim: Develop a webpage using pseudo-classes and pseudo-elements, including ::before and ::after, to insert decorative or functional content without changing the HTML.
+Concept: Pseudo-classes such as :hover and :focus style an element in a particular state. Pseudo-elements such as ::before and ::after create generated content around an element's content.
+Expected output: A notice card with hover/focus effects and decorative symbols added through CSS.

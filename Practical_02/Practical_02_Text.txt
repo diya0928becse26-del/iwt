@@ -1,0 +1,5 @@
+Practical 2: Basic HTML5 Personal Profile
+
+Aim: Create a personal profile page using the basic HTML5 structure, headings, paragraphs, text formatting, comments and hyperlinks.
+Concept: HTML elements organize webpage content. Headings define sections, paragraphs contain text, formatting tags add emphasis, comments are ignored by the browser, and anchors create links.
+Expected output: A simple profile page with an introduction, interests and a useful link.

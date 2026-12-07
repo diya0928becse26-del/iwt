@@ -1,0 +1,5 @@
+Practical 5: College Event Webpage with Multimedia
+
+Aim: Create a college event webpage incorporating images, audio and video with suitable HTML5 elements and attributes.
+Concept: The img element displays images, while audio and video embed media. Controls let visitors play, pause and adjust media. Replace the sample media paths with files available in your project.
+Expected output: An event page with a banner image, audio player and video player.

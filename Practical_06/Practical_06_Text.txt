@@ -1,0 +1,5 @@
+Practical 6: HTML5 Student Registration Form
+
+Aim: Create an HTML5 student registration form with text/password fields, radio buttons, checkboxes, dropdown, textarea and buttons.
+Concept: The form element groups controls and submits user input. Labels identify fields, while different input types collect different kinds of information.
+Expected output: A registration form containing student details, course selection and interests.

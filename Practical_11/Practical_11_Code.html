@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Styling Methods</title>
+  <style>
+body { margin: 0; font-family: Arial, sans-serif; color: #263746; }
+header { background: #19365b; color: white; padding: 18px 30px; }
+main { margin: 30px auto; padding: 20px; max-width: 800px; }
+.external-box { border: 2px solid #315b85; padding: 15px; margin-top: 18px; background: #fff8e8; }
+
+</style>
+  <style>
+    h2 { color: #315b85; text-transform: uppercase; }
+    .internal-box { background: #edf4fb; padding: 15px; font-size: 1.1rem; }
+  </style>
+</head>
+<body>
+  <header><h1>CSS Styling Demonstration</h1></header>
+  <main>
+    <h2>Internal CSS</h2>
+    <p class="internal-box">This paragraph is styled using an internal style sheet.</p>
+    <p style="color: #b34a35; font-weight: bold;">This paragraph uses inline CSS.</p>
+    <p class="external-box">This paragraph is styled using external CSS.</p>
+  </main>
+</body>
+</html>

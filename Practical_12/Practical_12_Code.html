@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSS Selectors Demo</title>
+  <style>
+    body { font-family: Arial; color: #263746; }
+    h1 { color: #315b85; }
+    .profile { background: #edf4fb; padding: 20px; }
+    #student-name { color: #a04432; }
+    input[type="email"] { border: 2px solid #315b85; padding: 8px; }
+    .profile p { line-height: 1.7; }
+    p { color: #4b5563; }
+    .profile p.note { color: #176b48; font-weight: bold; }
+  </style>
+</head>
+<body>
+  <h1>Student Profile</h1>
+  <section class="profile">
+    <h2 id="student-name">Aarav Sharma</h2>
+    <p>Course: B.Tech Computer Science</p>
+    <p class="note">Interested in web development and programming.</p>
+    <label>Email: <input type="email" value="aarav@example.com"></label>
+  </section>
+</body>
+</html>

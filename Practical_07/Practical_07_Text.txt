@@ -1,0 +1,5 @@
+Practical 7: HTML5 Form Validation
+
+Aim: Enhance the student registration form using required, pattern, min, max, minlength, maxlength, email and other validation attributes.
+Concept: HTML5 validation checks user input in the browser before form submission. Attributes such as required, type=email, minlength, maxlength, min, max and pattern set validation rules.
+Expected output: The browser displays validation messages when required information is missing or does not match the specified rules.
